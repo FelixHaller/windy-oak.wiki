@@ -4,6 +4,7 @@
 
 ###REST design patterns
 * http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#docs
+* https://www.youtube.com/watch?v=NjpKwiRORI4
 
 ###git workflows
 * https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
