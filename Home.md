@@ -1,4 +1,4 @@
-# Project Hub (codename: windy-oak)
+# codename: windy-oak
 
 ##Quellen:
 
