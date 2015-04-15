@@ -2,9 +2,12 @@
 
 ##Quellen:
 
-###REST design patterns
+### REST design patterns
 * http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#docs
 * https://www.youtube.com/watch?v=NjpKwiRORI4
 
-###git workflows
+### REST+JSON Test Server
+http://jsonplaceholder.typicode.com/
+
+### git workflows
 * https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
