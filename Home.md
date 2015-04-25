@@ -11,5 +11,6 @@ http://jsonplaceholder.typicode.com/
 
 ### git workflows
 * https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
+
 ### versioning
 * http://semver.org/
