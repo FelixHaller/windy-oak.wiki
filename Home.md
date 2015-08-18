@@ -14,3 +14,6 @@ http://jsonplaceholder.typicode.com/
 
 ### versioning
 * http://semver.org/
+
+### Jersey with Spring
+* http://javaswamy.blogspot.de/2010/01/making-jersey-work-with-spring.html
